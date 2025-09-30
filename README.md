@@ -26,3 +26,14 @@ The goal is to strengthen Flask fundamentals while creating a useful real-world 
 ---
 
 ## 📂 Project Structure
+portfolio-flask/
+│── static/ # CSS, JS, Images
+│── templates/ # HTML templates
+│ ├── base.html
+│ ├── index.html
+│ ├── about.html
+│ ├── projects.html
+│ └── contact.html
+│── app.py # Main Flask app
+│── requirements.txt # Dependencies
+└── README.md
